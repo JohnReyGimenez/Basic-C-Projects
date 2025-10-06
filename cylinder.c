@@ -5,3 +5,5 @@ int main(void)
     printf("Hello World");
     return 0;  
 }
+
+// Ctrl-alt-N for running code
