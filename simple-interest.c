@@ -13,6 +13,6 @@ int main(void)
      printf("Enter rate: ");
     scanf("%f", &r); 
 
-    printf("Simple Interest: %lf\n", p * t * r / 100); // prints get volume
+    printf("Simple Interest: %lf\n", p * t * r / 100); // prints Simple Interest
     return 0;  
 }
