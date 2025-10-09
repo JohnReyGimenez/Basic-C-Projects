@@ -1,22 +1,21 @@
 #include<stdio.h>
 #include<math.h>
 
-int doCompute(int a);
+int doCompute(int a, int expo);
 
 int main(){
-    int x, R;
+    int x, square, cube;
     printf("Enter integer: ");
     scanf("%d", &x);
-    R = doCompute(int a);
-    printf("the square is %d",R);
-
+    square = doCompute(x,2);
+    printf("\nthe square is %d",square);
+    cube = doCompute(x,3);
+    printf("\nthe square is %d",cube);
     return 0;
 
 
 }
 
-int doCompute(int a) {
-    int R;
-    R = a*a;
-    return R;
+int doCompute(int a, int expo) {
+    return pow(a, expo);;
 }
